@@ -63,7 +63,11 @@ python devasc_sa_completed.py
 ```
 
 ## Testing
+### Successful Webex Bot Execution
 
+The following screenshot shows the bot successfully receiving a `/5` command, retrieving the ISS coordinates, and sending the location report to a Webex room.
+
+![Webex ISS Bot Successful Report](webex-iss-report.PNG)
 The application was tested with live API integration. A Webex command was successfully received, ISS coordinates were retrieved, reverse geocoding was attempted, and the resulting report was successfully sent to the selected Webex room.
 
 A location may display "No matching address found" when the ISS is above an ocean or an unpopulated area.
